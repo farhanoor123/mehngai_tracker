@@ -1,0 +1,40 @@
+name: mehngai_tracker
+description: Pakistan ke asli rate, awam ke liye.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management + routing + dependency injection (MVVM ke liye)
+  get: ^4.6.6
+
+  # REST API calls
+  dio: ^5.4.3
+
+  # Fonts (Inter + Space Grotesk), design ke mutabiq
+  google_fonts: ^6.2.1
+
+  # Rs 2,687 jaisi formatting
+  intl: ^0.19.0
+
+  # Phone ke andar cache (internet na ho to purane rate)
+  shared_preferences: ^2.2.3
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
